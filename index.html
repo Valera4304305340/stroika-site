@@ -14,8 +14,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Шапка -->
-    <header class="header sticky-top ">
+    <header class="header sticky-top">
         <nav class="navbar navbar-expand-lg navbar-light">
             <div class="container">
                 <a class="navbar-brand d-flex align-items-center" href="#hero">
@@ -25,20 +24,17 @@
                         <small class="text-muted">Строительная компания</small>
                     </div>
                 </a>
-                
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-auto me-4">
                         <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
                         <li class="nav-item"><a class="nav-link" href="#services">Услуги</a></li>
                         <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
                         <li class="nav-item"><a class="nav-link" href="#orders">Отзывы</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>  
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
                     </ul>
-                    
                     <div class="d-flex gap-2">
                         <div id="userInfo" class="d-none align-items-center me-2">
                             <span class="badge bg-orange me-2" id="userName"></span>
@@ -50,27 +46,23 @@
                             <i class="bi bi-box-arrow-in-right me-1"></i>Вход
                         </button>
                         <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#registerModal" id="showRegisterBtn">
-    <i class="bi bi-person-plus me-1"></i>Регистрация
-</button>
+                            <i class="bi bi-person-plus me-1"></i>Регистрация
+                        </button>
                     </div>
                 </div>
             </div>
         </nav>
     </header>
 
-    <!-- Модальные окна (все наверху) -->
-   <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title"><i class="bi bi-person-plus me-2"></i>Регистрация</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-            </div>
-            <div class="modal-body">
-                <div id="registerMessage" class="alert d-none" role="alert"></div>
-                
-                <!-- ШАГ 1: Ввод данных -->
-                <div id="registerStep1">
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="bi bi-person-plus me-2"></i>Регистрация</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="registerMessage" class="alert d-none" role="alert"></div>
                     <form id="registerForm">
                         <div class="row">
                             <div class="col-md-6 mb-3">
@@ -108,28 +100,9 @@
                         <small>Уже есть аккаунт? <a href="#" class="text-orange" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">Войти</a></small>
                     </div>
                 </div>
-
-                <!-- ШАГ 2: Ввод кода (изначально скрыт) -->
-                <div id="registerStep2" class="d-none text-center">
-                    <div class="mb-4">
-                        <i class="bi bi-envelope-check text-success" style="font-size: 4rem;"></i>
-                    </div>
-                    <h5 class="mb-3">Проверьте почту</h5>
-                    <p class="text-muted mb-4">Мы отправили 6-значный код на <br><strong id="sentToEmail"></strong></p>
-                    
-                    <div class="mb-4">
-                        <input type="text" class="form-control form-control-lg text-center fw-bold" 
-                               id="verificationCode" placeholder="000000" maxlength="6" 
-                               style="letter-spacing: 10px; font-size: 24px;">
-                    </div>
-                    
-                    <button type="button" class="btn btn-orange w-100 mb-3" id="verifyBtn">Подтвердить код</button>
-                    <button type="button" class="btn btn-link text-muted w-100" id="backToStep1">Изменить данные</button>
-                </div>
             </div>
         </div>
     </div>
-</div>
 
     <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
@@ -182,7 +155,6 @@
         </div>
     </div>
 
-    <!-- Герой секция -->
     <section id="hero" class="hero-section position-relative">
         <div class="hero-overlay"></div>
         <img src="trybi.jpg" alt="Строительство" class="hero-image" onerror="this.style.display='none'">
@@ -200,9 +172,7 @@
         </div>
     </section>
 
-    <!-- Преимущества -->
-        <!-- Преимущества (Bento Style) -->
-       <section id="about" class="py-5 bg-light">
+    <section id="about" class="py-5 bg-light">
         <div class="container py-4">
             <div class="text-center mb-5">
                 <h2 class="section-title mb-3">Наши преимущества</h2>
@@ -240,11 +210,10 @@
         </div>
     </section>
 
-    <!-- Прайс-лист -->
     <section id="prices" class="py-5">
         <div class="container py-4">
             <div class="text-center mb-5">
-             <h2 class="section-title mb-3">Прайс-лист</h2>
+                <h2 class="section-title mb-3">Прайс-лист</h2>
                 <p class="lead text-muted">Актуальные цены на строительные услуги</p>
             </div>
             <div class="row g-4">
@@ -286,7 +255,6 @@
         </div>
     </section>
 
-    <!-- Услуги -->
     <section id="services" class="py-5 bg-light">
         <div class="container py-4">
             <div class="text-center mb-5">
@@ -337,7 +305,6 @@
         </div>
     </section>
 
-    <!-- Форма заказа -->
     <section id="forma" class="py-5">
         <div class="container py-4">
             <div class="text-center mb-5">
@@ -391,7 +358,6 @@
         </div>
     </section>
 
-    <!-- Отзывы -->
     <section id="orders" class="py-5 bg-light">
         <div class="container py-4">
             <div class="text-center mb-5">
@@ -457,7 +423,6 @@
         </div>
     </section>
 
-    <!-- Контакты -->
     <section id="contacts" class="py-5">
         <div class="container py-4">
             <div class="text-center mb-5">
@@ -514,7 +479,6 @@
         </div>
     </section>
 
-    <!-- Футер -->
     <footer class="footer bg-dark text-light pt-5 pb-3">
         <div class="container">
             <div class="row g-4">
@@ -561,7 +525,6 @@
         </div>
     </footer>
 
-    <!-- Кнопки и скрипты -->
     <button id="callButton" class="btn btn-orange rounded-circle shadow-lg fixed-btn-left" data-bs-toggle="modal" data-bs-target="#callModal"><i class="bi bi-telephone"></i></button>
     <button id="scrollTopButton" class="btn btn-dark rounded-circle shadow-lg fixed-btn-right" style="display: none;"><i class="bi bi-arrow-up"></i></button>
 
